@@ -1,0 +1,69 @@
+{
+  "cv_path": "",
+  "personal": {
+    "first_name": "FILL_ME",
+    "last_name": "FILL_ME",
+    "full_name": "FILL_ME",
+    "email": "FILL_ME",
+    "phone": "FILL_ME",
+    "gender": "FILL_ME",
+    "date_of_birth": "FILL_ME",
+    "marital_status": "FILL_ME",
+    "children": 0,
+    "nationality": "FILL_ME",
+    "current_location": "FILL_ME",
+    "driving_licence": "FILL_ME",
+    "willing_to_travel": "FILL_ME",
+    "linkedin": "FILL_ME"
+  },
+  "saudi_details": {
+    "iqama_transferable": "FILL_ME",
+    "iqama_profession": "FILL_ME",
+    "previous_sponsorship_transfers": 0,
+    "notice_period": "FILL_ME",
+    "expected_salary": "FILL_ME",
+    "do_not_fill": "FILL_ME"
+  },
+  "experience": {
+    "total_years": "FILL_ME",
+    "current": {
+      "title": "FILL_ME",
+      "company": "FILL_ME",
+      "location": "FILL_ME",
+      "from": "FILL_ME",
+      "to": "FILL_ME"
+    },
+    "previous": [
+      "FILL_ME"
+    ],
+    "abroad_experience": "FILL_ME"
+  },
+  "education": {
+    "degree": "FILL_ME",
+    "university": "FILL_ME",
+    "graduated": "FILL_ME",
+    "gpa": "FILL_ME"
+  },
+  "skills": [
+    "FILL_ME"
+  ],
+  "screening_answers": {
+    "bachelor_in_electrical_automation_or_instrumentation": "FILL_ME",
+    "dcs_experience": "FILL_ME",
+    "esd_experience": "FILL_ME",
+    "pumping_station_experience": "FILL_ME",
+    "aramco_project_experience": "FILL_ME",
+    "relatives_at_company": "FILL_ME",
+    "current_hitachi_group_employee": "FILL_ME",
+    "cmms_used": "FILL_ME"
+  },
+  "travel": {
+    "home_airport": "FILL_ME",
+    "passport_number": "FILL_ME",
+    "preferences": "FILL_ME"
+  },
+  "target_roles": [
+    "FILL_ME"
+  ],
+  "learned_answers": {}
+}

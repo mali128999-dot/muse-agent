@@ -1,0 +1,5 @@
+.env
+profile.json
+data/
+__pycache__/
+*.zip
